@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Manifestation, Affirmation and Mindset App Landscape 2027: 15 Apps Audited from Public Sources"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: CC-BY-4.0
+url: "https://www.omzoe.com/articles/manifestation-and-mindset-apps-compared"
+repository-code: "https://github.com/omzoe/mindset-app-landscape"
+authors:
+  - name: "Omzoe"
+keywords:
+  - manifestation apps
+  - affirmation apps
+  - meditation apps
+  - mindset apps
+  - app transparency
+  - dataset
+abstract: >-
+  A dated, source-verified audit of Omzoe and 14 manifestation, affirmation and meditation apps:
+  practice formats, personalisation, pricing and ownership, and ten transparency criteria, every
+  cell with a one-line note and the public URLs it was read from.

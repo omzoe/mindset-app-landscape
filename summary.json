@@ -1,0 +1,211 @@
+{
+  "checkDate": "2026-12-15",
+  "competitors": 14,
+  "byPeerGroup": {
+    "audio-affirmation": 5,
+    "manifestation-spiritual": 5,
+    "mainstream-audio": 4
+  },
+  "formats": {
+    "omzoeYes": 9,
+    "perApp": {
+      "i-am": {
+        "yes": 1,
+        "partial": 0
+      },
+      "innertune": {
+        "yes": 1,
+        "partial": 1
+      },
+      "noesis": {
+        "yes": 2,
+        "partial": 2
+      },
+      "selfpause": {
+        "yes": 1,
+        "partial": 1
+      },
+      "thinkup": {
+        "yes": 1,
+        "partial": 3
+      },
+      "gaia": {
+        "yes": 1,
+        "partial": 1
+      },
+      "law-of-attraction-toolbox": {
+        "yes": 3,
+        "partial": 1
+      },
+      "manifestive": {
+        "yes": 2,
+        "partial": 2
+      },
+      "mindvalley": {
+        "yes": 2,
+        "partial": 1
+      },
+      "perfectly-happy": {
+        "yes": 2,
+        "partial": 0
+      },
+      "balance": {
+        "yes": 2,
+        "partial": 0
+      },
+      "calm": {
+        "yes": 3,
+        "partial": 1
+      },
+      "headspace": {
+        "yes": 3,
+        "partial": 1
+      },
+      "insight-timer": {
+        "yes": 5,
+        "partial": 1
+      }
+    },
+    "maxCompetitorYes": 5,
+    "competitorsWithAtLeastFourYes": 1,
+    "byCapability": {
+      "affirmations": {
+        "Yes": 9,
+        "Partial": 0,
+        "No": 0,
+        "Not disclosed": 5
+      },
+      "believabilityCalibrationGate": {
+        "Yes": 0,
+        "Partial": 0,
+        "No": 1,
+        "Not disclosed": 13
+      },
+      "guidedMeditation": {
+        "Yes": 8,
+        "Partial": 2,
+        "No": 0,
+        "Not disclosed": 4
+      },
+      "subliminalAudio": {
+        "Yes": 1,
+        "Partial": 0,
+        "No": 0,
+        "Not disclosed": 13
+      },
+      "sleepStories": {
+        "Yes": 3,
+        "Partial": 0,
+        "No": 0,
+        "Not disclosed": 11
+      },
+      "affirmativeSongs": {
+        "Yes": 0,
+        "Partial": 0,
+        "No": 0,
+        "Not disclosed": 14
+      },
+      "dailyPracticeCardsOrReframes": {
+        "Yes": 5,
+        "Partial": 6,
+        "No": 0,
+        "Not disclosed": 3
+      },
+      "visionBoards": {
+        "Yes": 3,
+        "Partial": 2,
+        "No": 0,
+        "Not disclosed": 9
+      },
+      "selfReflectionCompassOrIkigai": {
+        "Yes": 0,
+        "Partial": 5,
+        "No": 0,
+        "Not disclosed": 9
+      }
+    },
+    "competitorsWithSongsForYourGoal": 0,
+    "competitorsWithBelievabilityGate": 0,
+    "competitorsGeneratingForOneGoal": 3
+  },
+  "ownership": {
+    "permanentOwnership": {
+      "Yes": 0,
+      "Partial": 6,
+      "No": 5,
+      "Not disclosed": 3
+    },
+    "oneOffPriceListed": 5,
+    "freeTier": 9,
+    "freeBrowserTools": 2
+  },
+  "transparency": {
+    "c1": {
+      "Yes": 3,
+      "Partial": 4,
+      "No": 0,
+      "Not disclosed": 7
+    },
+    "c2": {
+      "Yes": 7,
+      "Partial": 3,
+      "No": 0,
+      "Not disclosed": 4
+    },
+    "c3": {
+      "Yes": 12,
+      "Partial": 2,
+      "No": 0,
+      "Not disclosed": 0
+    },
+    "c4": {
+      "Yes": 1,
+      "Partial": 5,
+      "No": 0,
+      "Not disclosed": 8
+    },
+    "c5": {
+      "Yes": 4,
+      "Partial": 7,
+      "No": 0,
+      "Not disclosed": 3
+    },
+    "c6": {
+      "Yes": 5,
+      "Partial": 7,
+      "No": 0,
+      "Not disclosed": 2
+    },
+    "c7": {
+      "Yes": 6,
+      "Partial": 8,
+      "No": 0,
+      "Not disclosed": 0
+    },
+    "c8": {
+      "Yes": 2,
+      "Partial": 9,
+      "No": 3,
+      "Not disclosed": 0
+    },
+    "c9": {
+      "Yes": 9,
+      "Partial": 4,
+      "No": 0,
+      "Not disclosed": 1
+    },
+    "c10": {
+      "Yes": 1,
+      "Partial": 9,
+      "No": 3,
+      "Not disclosed": 1
+    }
+  },
+  "transparencyTotals": {
+    "Yes": 50,
+    "Partial": 58,
+    "No": 6,
+    "Not disclosed": 26,
+    "cells": 140
+  }
+}

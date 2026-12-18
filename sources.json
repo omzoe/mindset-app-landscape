@@ -1,0 +1,895 @@
+[
+  {
+    "url": "https://omzoe.com/how-omzoe-works",
+    "kind": "website",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://omzoe.com/affirmations/how-we-write",
+    "kind": "website",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://omzoe.com/privacy",
+    "kind": "privacy",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://omzoe.com/terms",
+    "kind": "terms",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://omzoe.com/disclaimer",
+    "kind": "website",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://omzoe.com/tools",
+    "kind": "website",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://omzoe.com/compass",
+    "kind": "website",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/omzoe-mindset-manifestation/id6819640946",
+    "kind": "app-store",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.omzoe.app",
+    "kind": "play-store",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://omzoe.com/articles/why-our-meditations-bring-you-back",
+    "kind": "website",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://omzoe.com/articles/why-our-sleep-stories-never-wake-you",
+    "kind": "website",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://omzoe.com/articles/why-most-affirmations-fail-the-believability-test",
+    "kind": "website",
+    "app": "omzoe",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/id874656917",
+    "kind": "app-store",
+    "app": "i-am",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://monkeytaps.net/",
+    "kind": "website",
+    "app": "i-am",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://monkeytaps.net/privacy",
+    "kind": "privacy",
+    "app": "i-am",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://monkeytaps.net/terms",
+    "kind": "terms",
+    "app": "i-am",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.hrd.iam&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "i-am",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://theiam.app/",
+    "kind": "website",
+    "app": "i-am",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://theiam.app/contract-conditions",
+    "kind": "terms",
+    "app": "i-am",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/id6443625379",
+    "kind": "app-store",
+    "app": "innertune",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://innertune.com",
+    "kind": "website",
+    "app": "innertune",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://innertune.com/apps/affirmations",
+    "kind": "website",
+    "app": "innertune",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://innertune.com/disclaimer",
+    "kind": "other",
+    "app": "innertune",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://innertune.com/privacy",
+    "kind": "privacy",
+    "app": "innertune",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://innertune.com/science",
+    "kind": "other",
+    "app": "innertune",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://innertune.com/terms-and-conditions",
+    "kind": "terms",
+    "app": "innertune",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.innertune.app&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "innertune",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/id6759935702",
+    "kind": "app-store",
+    "app": "noesis",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.trynoesis.app/",
+    "kind": "website",
+    "app": "noesis",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.trynoesis.app/blog/do-affirmations-work/",
+    "kind": "other",
+    "app": "noesis",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.trynoesis.app/evidence-standards/",
+    "kind": "other",
+    "app": "noesis",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.trynoesis.app/privacy/",
+    "kind": "privacy",
+    "app": "noesis",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.trynoesis.app/terms/",
+    "kind": "terms",
+    "app": "noesis",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/selfpause/id1518538414",
+    "kind": "app-store",
+    "app": "selfpause",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.app.selfpause&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "selfpause",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.selfpause.com/",
+    "kind": "website",
+    "app": "selfpause",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.selfpause.com/positive-affirmation-generator",
+    "kind": "website",
+    "app": "selfpause",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.selfpause.com/privacy",
+    "kind": "privacy",
+    "app": "selfpause",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.selfpause.com/terms",
+    "kind": "terms",
+    "app": "selfpause",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/id906660772",
+    "kind": "app-store",
+    "app": "thinkup",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.think.up&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "thinkup",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://thinkup.me/",
+    "kind": "website",
+    "app": "thinkup",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200,
+    "note": "Schema curl (UA 'Mozilla/5.0') returned 406; full browser User-Agent returned 200"
+  },
+  {
+    "url": "https://thinkup.me/faq/",
+    "kind": "help",
+    "app": "thinkup",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200,
+    "note": "Schema curl (UA 'Mozilla/5.0') returned 406; full browser User-Agent returned 200"
+  },
+  {
+    "url": "https://thinkup.me/privacy-policy/",
+    "kind": "privacy",
+    "app": "thinkup",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200,
+    "note": "Schema curl (UA 'Mozilla/5.0') returned 406; full browser User-Agent returned 200"
+  },
+  {
+    "url": "https://thinkup.me/terms-of-use/",
+    "kind": "terms",
+    "app": "thinkup",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 404,
+    "note": "Schema curl (UA 'Mozilla/5.0') returned 406; full browser User-Agent returned 404"
+  },
+  {
+    "url": "https://apps.apple.com/us/app/gaia-streaming-consciousness/id821068605",
+    "kind": "app-store",
+    "app": "gaia",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://gaiasupportcenter.zendesk.com/api/v2/help_center/en-us/articles/221752368.json",
+    "kind": "help",
+    "app": "gaia",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://gaiasupportcenter.zendesk.com/api/v2/help_center/en-us/articles/28271540036891.json",
+    "kind": "help",
+    "app": "gaia",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://gaiasupportcenter.zendesk.com/api/v2/help_center/en-us/articles/41923308641691.json",
+    "kind": "help",
+    "app": "gaia",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.gaia.com",
+    "kind": "website",
+    "app": "gaia",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.gaia.com/gaia-plus",
+    "kind": "pricing",
+    "app": "gaia",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.gaia.com/terms-privacy",
+    "kind": "privacy",
+    "app": "gaia",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://gaiasupportcenter.zendesk.com/hc/en-us/articles/28271540036891",
+    "kind": "help",
+    "app": "gaia",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 403
+  },
+  {
+    "url": "http://www.lawofattractiontoolboxapp.com",
+    "kind": "website",
+    "app": "law-of-attraction-toolbox",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "http://www.lawofattractiontoolboxapp.com/app-privacy-policy/",
+    "kind": "privacy",
+    "app": "law-of-attraction-toolbox",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "http://www.lawofattractiontoolboxapp.com/app-terms-and-conditions/",
+    "kind": "terms",
+    "app": "law-of-attraction-toolbox",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "http://www.lawofattractiontoolboxapp.com/faq/",
+    "kind": "help",
+    "app": "law-of-attraction-toolbox",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/law-of-attraction-toolbox/id1287758917",
+    "kind": "app-store",
+    "app": "law-of-attraction-toolbox",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.inspired_apps.lawofattractiontoolbox&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "law-of-attraction-toolbox",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/manifestive-manifest-journal/id6751211382",
+    "kind": "app-store",
+    "app": "manifestive",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.manifestive.app",
+    "kind": "website",
+    "app": "manifestive",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.manifestive.app/",
+    "kind": "website",
+    "app": "manifestive",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.manifestive.app/affirmation-generator",
+    "kind": "website",
+    "app": "manifestive",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.manifestive.app/faq",
+    "kind": "help",
+    "app": "manifestive",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.manifestive.app/journal",
+    "kind": "website",
+    "app": "manifestive",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.manifestive.app/privacy",
+    "kind": "privacy",
+    "app": "manifestive",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.manifestive.app/soulmate-sketch",
+    "kind": "website",
+    "app": "manifestive",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.manifestive.app/terms",
+    "kind": "terms",
+    "app": "manifestive",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.manifestive.app/vision-board",
+    "kind": "website",
+    "app": "manifestive",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/mindvalley-self-improvement/id1108786610",
+    "kind": "app-store",
+    "app": "mindvalley",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.mindvalley.mva&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "mindvalley",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.mindvalley.com",
+    "kind": "website",
+    "app": "mindvalley",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.mindvalley.com/membership",
+    "kind": "pricing",
+    "app": "mindvalley",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.mindvalley.com/privacy-policy",
+    "kind": "privacy",
+    "app": "mindvalley",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.mindvalley.com/terms-of-use",
+    "kind": "terms",
+    "app": "mindvalley",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/vision-board-perfectly-happy/id1486165358",
+    "kind": "app-store",
+    "app": "perfectly-happy",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://perfectlyhappy.com",
+    "kind": "website",
+    "app": "perfectly-happy",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://perfectlyhappy.com/cancelation/",
+    "kind": "help",
+    "app": "perfectly-happy",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://perfectlyhappy.com/digital-vision-board-app/",
+    "kind": "website",
+    "app": "perfectly-happy",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://perfectlyhappy.com/en/privacy-policy/",
+    "kind": "privacy",
+    "app": "perfectly-happy",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://perfectlyhappy.com/en/terms-and-conditions/",
+    "kind": "terms",
+    "app": "perfectly-happy",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.perfectlyhappy.meditation&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "perfectly-happy",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/balance-meditation-sleep/id1361356590",
+    "kind": "app-store",
+    "app": "balance",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.elevatelabs.geonosis&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "balance",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://themindcompany.com/apps/balance",
+    "kind": "website",
+    "app": "balance",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.balanceapp.com",
+    "kind": "website",
+    "app": "balance",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://themindcompany.com/",
+    "kind": "website",
+    "app": "balance",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://themindcompany.com/terms-and-conditions",
+    "kind": "terms",
+    "app": "balance",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://themindcompany.com/privacy-policy",
+    "kind": "privacy",
+    "app": "balance",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://themindcompany.com/help",
+    "kind": "help",
+    "app": "balance",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://support.balanceapp.com/",
+    "kind": "help",
+    "app": "balance",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 403
+  },
+  {
+    "url": "https://assets.ctfassets.net/dlp7spg7n8pp/44GtDrzbEoF0F3X5Qu5Zpm/a6db288456e7d819f279f617419ad24a/Balance_White_Paper_2025_2.pdf",
+    "kind": "other",
+    "app": "balance",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://apps.apple.com/us/app/calm/id571800810",
+    "kind": "app-store",
+    "app": "calm",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.calm.android&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "calm",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.calm.com/",
+    "kind": "website",
+    "app": "calm",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.calm.com/sleep",
+    "kind": "website",
+    "app": "calm",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.calm.com/subscribe",
+    "kind": "pricing",
+    "app": "calm",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.calm.com/terms",
+    "kind": "terms",
+    "app": "calm",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.calm.com/privacy-policy",
+    "kind": "privacy",
+    "app": "calm",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://health.calm.com/resources/clinical-studies/",
+    "kind": "other",
+    "app": "calm",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://blog.calm.com/how-we-use-ai",
+    "kind": "other",
+    "app": "calm",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://support.calm.com/hc/en-us/articles/115002473607-How-to-turn-off-auto-renewal-or-cancel-my-subscription",
+    "kind": "help",
+    "app": "calm",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 403
+  },
+  {
+    "url": "https://apps.apple.com/us/app/headspace-sleep-meditation/id493145008",
+    "kind": "app-store",
+    "app": "headspace",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.getsomeheadspace.android&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "headspace",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.headspace.com/",
+    "kind": "website",
+    "app": "headspace",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.headspace.com/subscriptions",
+    "kind": "pricing",
+    "app": "headspace",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.headspace.com/terms-and-conditions",
+    "kind": "terms",
+    "app": "headspace",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.headspace.com/privacy-policy",
+    "kind": "privacy",
+    "app": "headspace",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.headspace.com/ai-mental-health-companion",
+    "kind": "website",
+    "app": "headspace",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.headspace.com/ai",
+    "kind": "website",
+    "app": "headspace",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://www.headspace.com/science",
+    "kind": "other",
+    "app": "headspace",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://help.headspace.com/hc/en-us/articles/115008364988-How-do-I-cancel-my-subscription",
+    "kind": "help",
+    "app": "headspace",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 403
+  },
+  {
+    "url": "https://apps.apple.com/us/app/insight-timer-meditate-sleep/id337472899",
+    "kind": "app-store",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://play.google.com/store/apps/details?id=com.spotlightsix.zentimerlite2&hl=en_US&gl=US",
+    "kind": "play-store",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://insighttimer.com/",
+    "kind": "website",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://insighttimer.com/premium",
+    "kind": "pricing",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://insighttimer.com/legal/terms-of-service",
+    "kind": "terms",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://insighttimer.com/legal/privacy-policy",
+    "kind": "privacy",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://insighttimer.com/science",
+    "kind": "other",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://help.insighttimer.com/support/solutions/articles/67000664579",
+    "kind": "help",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://help.insighttimer.com/support/solutions/articles/67000675827",
+    "kind": "help",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://help.insighttimer.com/support/solutions/articles/67000664900",
+    "kind": "help",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://help.insighttimer.com/support/solutions/articles/67000664582",
+    "kind": "help",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://insighttimer.com/meditation-topics/affirmations",
+    "kind": "website",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://insighttimer.com/meditation-topics/subliminals",
+    "kind": "website",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://insighttimer.com/sleep/bedtime-stories/sleep-stories",
+    "kind": "website",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  },
+  {
+    "url": "https://insighttimer.com/help-now",
+    "kind": "help",
+    "app": "insight-timer",
+    "checkedOn": "2026-12-15",
+    "httpStatus": 200
+  }
+]
