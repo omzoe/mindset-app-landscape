@@ -100,7 +100,7 @@ An array of `{ url, kind, app, checkedOn, httpStatus, note? }`. `kind` is one of
 
 ## Updates and corrections
 
-Every row is re-checked each quarter, next by 2027-03-15; each re-check is a new minor version. A row older than 90 days is not cited until it has been re-read. If you make one of these apps and a cell is out of date, email support@omzoe.com with a dated public link.
+Every row is re-checked each quarter, next by 2027-03-15; each re-check is a new minor version. A row older than 90 days is not cited until it has been re-read. If you make one of these apps and a cell is out of date, contact us through [omzoe.com/support](https://www.omzoe.com/support) with a dated public link.
 
 ## Cite this dataset
 

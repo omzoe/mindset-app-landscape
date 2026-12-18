@@ -49,7 +49,7 @@ Omzoe makes one of the apps in this dataset and wrote the criteria. Its row is s
 
 ## Maintenance
 
-Re-checked quarterly, next by 2027-03-15. Each re-check is released as a new minor version; earlier versions stay available. Corrections: support@omzoe.com with a dated public link. A cell changes only on public evidence.
+Re-checked quarterly, next by 2027-03-15. Each re-check is released as a new minor version; earlier versions stay available. Corrections: through [omzoe.com/support](https://www.omzoe.com/support), with a dated public link. A cell changes only on public evidence.
 
 ## Licensing
 
